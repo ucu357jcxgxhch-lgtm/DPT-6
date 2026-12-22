@@ -1,2 +1,0 @@
--keepattributes Signature
--keep class org.json.** { *; }
